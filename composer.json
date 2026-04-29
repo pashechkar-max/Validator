@@ -1,0 +1,27 @@
+{
+  "name": "pashechkar-max/validator",
+  "description": "validator",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "pashechkar",
+      "email": "polina.ushakova.2007@internet.ru"
+    }
+  ],
+  "minimum-stability": "dev",
+  "version": "dev-master",
+  "require": {
+    "php": "^7.4 | ^8.0",
+    "illuminate/database": "12.x-dev"
+  },
+  "autoload": {
+    "psr-4": {
+      "Src\\Validator\\": "src/Validator/",
+      "Validators\\": "src/Validators/"
+    },
+    "files": [
+      "src/helpers.php"
+    ]
+  }
+}
